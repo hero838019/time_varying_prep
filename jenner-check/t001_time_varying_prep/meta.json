@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_time_varying_prep",
+  "source_file": "time_varying__prep_02282026.sas",
+  "source_blob_sha": "63f754bb2dd28f1ae6f878a80380e908768a0898",
+  "source_commit": "f709a328b04fc0e27ab27d3389231a77a3e7c810",
+  "notes": "Full self-contained longitudinal data-prep pipeline: DATA steps with call streaminit()-seeded rand() generate a 50-patient cohort, raw claims, and OCS prescriptions; builds 90-day interval shells; maps claims into intervals; constructs OCS continuous-use episodes with a 60-day gap rule; PROC SQL flags overlapping intervals; MERGE by patid/interval assembles the final long dataset. Runs verbatim (byte-identical script.sas); autoexec only adds options obs=100. Deterministic across repeated POSTs (fixed seeds)."
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-07-13T02:53:02Z",
+  "_captured_run_id": "r_aa2dd26cdffb41dfbf3ff3ac17fac725",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cohort_baseline (50 rows, 3 columns).",
+    "NOTE: Table interval_ocs_flags created.",
+    "NOTE: Wrote final_merged_long (100 rows, 12 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
